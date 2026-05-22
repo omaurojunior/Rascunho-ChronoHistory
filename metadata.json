@@ -1,0 +1,6 @@
+{
+  "name": "ChronoHistory",
+  "description": "Linha do tempo visual, cronológica e geográfica interativa de acontecimentos históricos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
